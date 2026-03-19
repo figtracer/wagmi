@@ -1,5 +1,13 @@
 # wagmi
 
+## 3.5.1
+
+### Patch Changes
+
+- Updated dependencies [[`2f4316c`](https://github.com/wevm/wagmi/commit/2f4316ced40944b3af01534e4b6e9c1a4455c7a6)]:
+  - @wagmi/core@3.4.1
+  - @wagmi/connectors@7.2.2
+
 ## 3.5.0
 
 ### Minor Changes
